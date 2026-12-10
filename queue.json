@@ -524,5 +524,15 @@
     "media": [
       "media/story-2026-12-13-2030-quiz-2-story/quiz-2-story.jpg"
     ]
+  },
+  {
+    "id": "reel-ex19-bunny-hop",
+    "type": "reel",
+    "when": "2026-12-11T19:30:00+05:30",
+    "media": [
+      "media/reel-ex19-bunny-hop/1-reel.mp4"
+    ],
+    "cover": "media/reel-ex19-bunny-hop/2-cover.jpg",
+    "caption": "Caught... and given six. 🏏\n\nThe bunny-hop catch is gone. Under the new Laws (MCC 2026 edition, in force since October 2026, and already in ICC playing conditions), a fielder who has been outside the boundary may touch the ball in the air only once. After that, they must stay wholly inside the boundary until the ball is dead, or it's a boundary. That's true even if a team-mate takes the catch.\n\nFair change, or bring the bunny hop back? Comment 👇\n\n#CricketTactics #CricketRules #BoundaryCatch #LawsOfCricket #Cricket"
   }
 ]
