@@ -304,5 +304,14 @@
   "story-2026-12-11-2030-quiz-2-story": {
     "skipped": "too late",
     "at": "2026-12-12T04:06:46.310Z"
+  },
+  "story-2026-12-12-1300-quiz-1-story": {
+    "skipped": "too late",
+    "at": "2026-12-12T20:00:07.167Z"
+  },
+  "story-2026-12-12-2030-quiz-2-story": {
+    "mediaId": "18132352310297125",
+    "type": "story",
+    "at": "2026-12-12T20:00:18.327Z"
   }
 }
